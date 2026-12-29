@@ -1,0 +1,24 @@
+name: Check the key
+# Says whether the secret UPDATE_KEY belongs to krix.pem, the key that every KriX OS PC knows. It shows and releases nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [krix.pem, .github/workflows/key.yml]
+permissions:
+  contents: read
+jobs:
+  key:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          [ -n "$UPDATE_KEY" ] || { echo "The secret UPDATE_KEY is missing."; exit 1; }
+          umask 077; trap 'rm -f "$RUNNER_TEMP/key.pem"' EXIT
+          printf '%s\n' "$UPDATE_KEY" > "$RUNNER_TEMP/key.pem"
+          openssl pkey -in "$RUNNER_TEMP/key.pem" -pubout 2>/dev/null | cmp -s - krix.pem || { echo "UPDATE_KEY doesn't belong to krix.pem."; exit 1; }
+          echo test > "$RUNNER_TEMP/words"
+          openssl pkeyutl -sign -rawin -inkey "$RUNNER_TEMP/key.pem" -in "$RUNNER_TEMP/words" -out "$RUNNER_TEMP/sig"
+          openssl pkeyutl -verify -rawin -pubin -inkey krix.pem -in "$RUNNER_TEMP/words" -sigfile "$RUNNER_TEMP/sig"
+        env:
+          UPDATE_KEY: ${{ secrets.UPDATE_KEY }}
