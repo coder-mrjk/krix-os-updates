@@ -1,6 +1,6 @@
 {
  "format": 1,
- "serial": 1,
+ "serial": 2,
  "channel": "stable",
  "releases": [
   {
@@ -23,13 +23,6 @@
      "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/krix-desktop_2.0.0_all.deb",
      "size": 29171614,
      "sha256": "8367f6559f2c78fe1411d02ea15573a9172e854e63eb2681d3feb370bca8d41d"
-    },
-    {
-     "name": "krix-installer",
-     "version": "2.0.0",
-     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/krix-installer_2.0.0_all.deb",
-     "size": 538476,
-     "sha256": "08bea90c47e7a1ec40ab259fcf562bb226e8e57435cae7a1727fbd553f65384d"
     },
     {
      "name": "kx-account",
