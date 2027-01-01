@@ -1,0 +1,165 @@
+{
+ "format": 1,
+ "serial": 3,
+ "channel": "beta",
+ "releases": [
+  {
+   "version": "2.0.1",
+   "date": "2027-01-01",
+   "title": "KriX OS 2.0.1",
+   "notes": [
+    "Connect the charger and don't switch the PC off while it installs. A power cut can leave it half done this one time. From the next update on, the PC goes on by itself",
+    "Help, the version and reporting a problem are in About KriX OS in the KriX menu, also without internet",
+    "KX Update goes on where it stopped when the internet goes away, keeps your choices, and can take a version from a USB stick",
+    "The start menu shows long names in full, and titles fit on small screens",
+    "KX Dev shows the tools that are already installed",
+    "KX Store sends no number of you and your PC any more when you only read reviews",
+    "The security check of the whole PC runs only when you start it in KX Lab"
+   ],
+   "packages": [
+    {
+     "name": "krix-desktop",
+     "version": "2.0.1",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/krix-desktop_2.0.1_all.deb",
+     "size": 29175148,
+     "sha256": "9c1e069f338a343c6c8fd6ee782fce111107e17d5384d3f2dd95ce710d98cbbd"
+    },
+    {
+     "name": "kx-account",
+     "version": "2.0.1",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/kx-account_2.0.1_amd64.deb",
+     "size": 1063564,
+     "sha256": "fcfcf8c56dbe45bd4620b52bf6c31f8e106b9376ea67c209f8e755b2159eba2d"
+    },
+    {
+     "name": "kx-apps",
+     "version": "2.0.1",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/kx-apps_2.0.1_all.deb",
+     "size": 15348,
+     "sha256": "3263f4708d6fe2ded9af9c506acdde9033b640a4fa3d2914b5f21b3abc2ce9fa"
+    },
+    {
+     "name": "kx-core",
+     "version": "2.0.1",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/kx-core_2.0.1_amd64.deb",
+     "size": 1196604,
+     "sha256": "1f6f17bc332bcab5291d0568c8de502ae2d87332883b30a9d81cb251e9ae2144"
+    },
+    {
+     "name": "kx-ui",
+     "version": "2.0.1",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/kx-ui_2.0.1_amd64.deb",
+     "size": 128552,
+     "sha256": "7eb59e8abe2052920c700bb6c3d4b685029325cb4ba42cb14b5193b6cac4723b"
+    },
+    {
+     "name": "plasma-discover-backend-flatpak",
+     "version": "6.3.6-1+0krix4",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/plasma-discover-backend-flatpak_6.3.6-1-0krix4_amd64.deb",
+     "size": 220880,
+     "sha256": "b062dee20b8c519567e6895de0bc30d73bccfa39432575e6dec199496fb3b12b"
+    },
+    {
+     "name": "plasma-discover-backend-fwupd",
+     "version": "6.3.6-1+0krix4",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/plasma-discover-backend-fwupd_6.3.6-1-0krix4_amd64.deb",
+     "size": 41548,
+     "sha256": "35d646a6a402eac03bb017f855d14bfedeb0a5256a24e76e4274062ce13ea3d5"
+    },
+    {
+     "name": "plasma-discover-common",
+     "version": "6.3.6-1+0krix4",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/plasma-discover-common_6.3.6-1-0krix4_all.deb",
+     "size": 517120,
+     "sha256": "7ae9863e3e3e8db64779ebeacd22393394d2693eb6d249527915700dba8cc39a"
+    },
+    {
+     "name": "plasma-discover",
+     "version": "6.3.6-1+0krix4",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.1/plasma-discover_6.3.6-1-0krix4_amd64.deb",
+     "size": 683392,
+     "sha256": "4172fd78e4de32819da7ae31eeac582011767d32aab24a20191806b62580ebb6"
+    }
+   ]
+  },
+  {
+   "version": "2.0.0",
+   "date": "2026-12-29",
+   "title": "KriX OS 2",
+   "notes": [
+    "A new desktop: three islands, a dock, a start menu and cards on the wallpaper, in light and dark",
+    "KX Mapla, the AI of KarthiX Labs, takes the place of KX Buddy. Old chats stay on the PC",
+    "KX Moments keeps everything that is open and brings it back with one click",
+    "KX Update loads a new version, restarts and installs it before the desktop starts",
+    "KX Connect reaches other PCs, servers and phones in your network",
+    "KX Dev and KX Lab bring tools for developers and for testing your own security",
+    "KX Calendar with reminders, and Control Center for everything you change often"
+   ],
+   "packages": [
+    {
+     "name": "krix-desktop",
+     "version": "2.0.0",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/krix-desktop_2.0.0_all.deb",
+     "size": 29171614,
+     "sha256": "8367f6559f2c78fe1411d02ea15573a9172e854e63eb2681d3feb370bca8d41d"
+    },
+    {
+     "name": "kx-account",
+     "version": "2.0.0",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/kx-account_2.0.0_amd64.deb",
+     "size": 1061776,
+     "sha256": "8e04af0684f2ea34fb6c11feb1f97e807fde90794c684db216cd643627a85214"
+    },
+    {
+     "name": "kx-apps",
+     "version": "2.0.0",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/kx-apps_2.0.0_all.deb",
+     "size": 15266,
+     "sha256": "f488fd8c1553faf8a5030f003644d3966fa05a4766d6eb82f27998f7e4698b96"
+    },
+    {
+     "name": "kx-core",
+     "version": "2.0.0",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/kx-core_2.0.0_amd64.deb",
+     "size": 1161046,
+     "sha256": "8dfeeb4d6999387a7ad9bc192a18dad20d8d9611b823817124a5c107cd9e4f32"
+    },
+    {
+     "name": "kx-ui",
+     "version": "2.0.0",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/kx-ui_2.0.0_amd64.deb",
+     "size": 127952,
+     "sha256": "d7c81434a47705263cd0d4dd7a32f093684aa5b4290c4f80421887310154318c"
+    },
+    {
+     "name": "plasma-discover-backend-flatpak",
+     "version": "6.3.6-1+0krix3",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/plasma-discover-backend-flatpak_6.3.6-1-0krix3_amd64.deb",
+     "size": 220100,
+     "sha256": "cdeeedcf9544fba2edeaf51eec7df3eb4cdcdd76e8296a8415363ae58806948a"
+    },
+    {
+     "name": "plasma-discover-backend-fwupd",
+     "version": "6.3.6-1+0krix3",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/plasma-discover-backend-fwupd_6.3.6-1-0krix3_amd64.deb",
+     "size": 41492,
+     "sha256": "6f95b38bfe2115ba00fe02b7687476f2531c65635f6b4ba737bea5306f17e1ad"
+    },
+    {
+     "name": "plasma-discover-common",
+     "version": "6.3.6-1+0krix3",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/plasma-discover-common_6.3.6-1-0krix3_all.deb",
+     "size": 517176,
+     "sha256": "4c8e60d56df9354001c83be091af6c8ff4ace09bd5c8cadf26385d258abf163d"
+    },
+    {
+     "name": "plasma-discover",
+     "version": "6.3.6-1+0krix3",
+     "url": "https://github.com/coder-mrjk/krix-os-updates/releases/download/v2.0.0/plasma-discover_6.3.6-1-0krix3_amd64.deb",
+     "size": 677440,
+     "sha256": "820de8dc691b2dfc00782267a29d7dbc31f30a25c29cd374ef7b0c497b8a98cd"
+    }
+   ]
+  }
+ ]
+}
